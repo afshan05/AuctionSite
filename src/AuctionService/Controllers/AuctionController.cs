@@ -86,6 +86,7 @@ namespace AuctionService.Controllers
             var result = await _context.SaveChangesAsync() > 0;
             if (!result) return BadRequest("could not update DB");
             return Ok();
+            
        }
     }
 }

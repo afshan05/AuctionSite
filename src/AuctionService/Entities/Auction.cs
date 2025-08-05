@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 namespace AuctionService.Entities
 {
-    public class Auction
+    public class Auction 
     {
         public Guid Id { get; set; }
         public int ReservePrice { get; set; } = 0;
